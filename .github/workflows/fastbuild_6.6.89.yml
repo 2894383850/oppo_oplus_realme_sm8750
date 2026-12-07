@@ -5,7 +5,7 @@ env:
   ANDROID_VERSION: 'android15'
   KERNEL_VERSION: '6.6'
   SUB_VERSION: '89'
- KERNEL_NAME: 'android15-8-gf4dc45704e54-abogki446052083-4k'
+  KERNEL_NAME: 'android15-8-gf4dc45704e54-abogki446052083-4k'
   CCACHE_KEY: ccache-ecsv4-6.6.89
 
 on:
@@ -132,7 +132,7 @@ jobs:
           echo "正在克隆源码仓库..."
           aria2c -s16 -x16 -k1M https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8750/archive/247a2472a11cfb427869fe10a6e4de43a7207a2e.zip -o common.zip && 
           unzip -q common.zip && 
-         mv "android_kernel_common_oneplus_sm8750-247a2472a11cfb427869fe10a6e4de43a7207a2e" common &&
+          mv "android_kernel_common_oneplus_sm8750-247a2472a11cfb427869fe10a6e4de43a7207a2e" common &&
           rm -rf common.zip &
           
           echo "正在克隆llvm-clang18工具链..." &&
